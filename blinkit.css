@@ -1,0 +1,282 @@
+.parent{
+    background-color: white;
+    width: 100%;
+    
+    
+}
+/* @media (max-width:380px) {
+    .parent{
+        background-color: rgb(216, 5, 5);
+    }
+} */
+
+.firstrow{
+    background-color: white;
+    flex-wrap: wrap;
+}
+.search{
+width: 500px;
+height: 50px;
+border: 1px;
+border-color: black;
+border-radius: 12px;
+margin-top: 20px;
+    background-color: lightgray;
+
+}
+
+
+.mycart{
+    height: 48px;
+    width: 100px;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.mycart:hover{
+ background-color: blue;
+ color: white;
+}
+.Login:hover{
+    background-color: green;
+    color: white;
+}
+.firstimage {
+   width: 1350px;
+   flex-wrap: wrap; 
+   
+}
+.thirdline{
+    width: 400px;
+    height: 250px;
+    border-radius: 15px;
+    margin-left: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.groceries{
+    width: 125px;
+    height: 205px;
+    margin-left: 5px;
+   
+}
+
+.groceries2{
+     width: 125px;
+    height: 205px;
+    margin-left: 5px;
+}
+.Dairy{
+    height: 100px;
+    width: 100px;
+}
+
+.curd1{
+    font-size: 20px;
+    display: flex; 
+}
+
+.milk1{
+    font-size: 17px;
+}
+.buttonss{
+    display: flex;
+    gap: 50px;
+    height: 30px; 
+}
+.button{
+    border: solid 1px;
+}
+.button:hover{
+    background-color: green;
+    color: white;
+}
+
+
+/* .allbutton{
+    display: inline-block;
+    width: 50px;
+} */
+
+.parent2{
+    border: 2px solid none;
+    /* height: 380px; */
+    margin-left: 45px;
+}
+
+/* .internalParent{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+} */
+
+.internalParent{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 55px;
+}
+
+.parent3{
+    border: 2px solid none;
+    /* height: 410px; */
+    background-color: white;
+    margin-left: 5px;
+}
+.internalParent2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 55px;
+}
+.parent4{
+    background-color: white;
+    border: 1px solid none ;
+    /* height: 410px; */
+     margin-left: 5px;
+}
+.internalParent3{
+    display: flex;
+    gap: 55px;
+}
+.internalParent4{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 55px;
+   
+}
+.parent5{
+     background-color: white;
+    border: 1px solid none;
+    /* height: 410px; */
+    margin-left: 2px;
+   
+}
+.parent6{
+   background-color: white;
+    border: 1px solid none;
+    /* height: 410px;  */
+    /* margin-left: 10px; */
+}
+.internalParent5{
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+.parent7{
+    background-color: white;
+    border: 1px solid none ;
+    /* height: 410px;  */  
+}
+.internalParent6{
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+.internalParent7{
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+.parent8{
+    background-color: white;
+    border: 1px solid none;
+    /* height: 435px;  */
+}
+
+
+ .parent9{
+    display: flex;
+    gap: 15px;
+    margin-left: 10px;
+ }
+ /* button:hover{
+    background-color: rgb(69, 228, 69);
+    color: white;
+
+ } */
+ /* .items{
+    height: 100px;
+    
+ } */
+ .boxx{
+     height: 550px;
+     /* width: 450px; */
+     /* padding: 15px; */
+     border: 1px solid none ;
+ }
+ .heading1{
+    display: flex;
+    gap: 50px;
+ }
+ .boxxx{
+      height: 550px;
+     width: 800px;
+     padding: 15px;
+     border: 1px solid none;
+ }
+ .div2{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+ }
+ .content{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    text-align: start;
+ }
+ .line1 div{
+    margin-bottom: 10px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: start; */
+    /* gap: 10px; */
+    /* display: grid;
+    grid-template-columns: repeat(1fr);
+    gap: 15px;
+    text-align: start; */
+    
+   
+ }
+ .line2 div{
+    margin-bottom: 10px;
+    /* display: grid;
+    grid-template-columns: repeat(1fr);
+    gap: 15px; */
+       
+ }
+ .line3 div{
+    margin-bottom: 10px;
+    /* display: grid;
+    grid-template-columns: repeat(1fr);
+    gap: 0px; */
+
+    
+ }
+ .line4 div{
+    margin-bottom: 10px;
+    /* display: grid;
+    grid-template-columns: repeat(1fr);
+    gap: 15px; */
+    
+    
+ }
+ .line5 div{
+     margin-bottom: 10px;
+    /* display: grid;
+    grid-template-columns: repeat(1fr);
+    gap: 15px;
+     */
+ }
+ .line6 div{
+    margin-bottom: 10px;
+    /* display: grid;
+    grid-template-columns: repeat(1fr);
+    gap: 15px; */
+     
+ }
+
+ .content2{
+     display: flex;
+     justify-content: space-between;
+    gap: 100px;
+    text-align: start;
+ }
